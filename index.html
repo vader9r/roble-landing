@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEEFED;--bg2:#E5E7E4;--ink:#1F2123;--mute:#5F6367;--line:#D3D6D2;--gold:#B08D4F;--on:#fff;--gap:16px;--sec:clamp(88px,10vw,144px);--head:clamp(48px,6vw,80px);
+:root{--bg:#F5F6F5;--bg2:#EDEFED;--ink:#1F2123;--mute:#5F6367;--line:#DCDEDB;--gold:#B08D4F;--on:#fff;--gap:16px;--sec:clamp(64px,7.5vw,108px);--head:clamp(36px,4.5vw,56px);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#16171A;--bg2:#1D1F22;--ink:#ECEDEB;--mute:#A1A5A9;--line:#33363A;--on:#16171A}}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -33,9 +33,9 @@ nav{display:flex;gap:2.2rem;font-size:.88rem;color:var(--mute)}nav a:hover{color
 .bar .btn{padding:.6rem 1.2rem;font-size:.85rem}
 @media(max-width:860px){nav{display:none}}
 .g{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap)}
-.hero{padding:clamp(40px,6vw,80px) 0 var(--sec)}
+.hero{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,48px)}.strip{padding:0 0 var(--sec)}
 .hero .g{align-items:center;row-gap:48px}
-.hero .tx{grid-column:1/7}.hero .im{grid-column:8/13;aspect-ratio:4/5}
+.hero .tx{grid-column:1/7}.hero .im{grid-column:7/13;display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr 1fr;gap:var(--gap);aspect-ratio:1/1.05}.hero .im>*{overflow:hidden;background:var(--bg2);min-height:0}.hero .im .tall{grid-row:span 2}
 .hero h1{font-size:clamp(2.6rem,5.6vw,4.9rem);margin-bottom:1.6rem}
 .hero .l{color:var(--mute);font-size:1.1rem;max-width:44ch;margin-bottom:2.4rem}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
@@ -45,7 +45,7 @@ nav{display:flex;gap:2.2rem;font-size:.88rem;color:var(--mute)}nav a:hover{color
 .sh{margin-bottom:var(--head)}.sh h2{grid-column:1/7;font-size:clamp(2rem,3.8vw,3.2rem)}.sh p{grid-column:8/13;color:var(--mute);align-self:end}
 @media(max-width:860px){.sh h2,.sh p{grid-column:1/-1}.sh h2{margin-bottom:1rem}}
 .sv{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
-.sv div{padding-top:1.6rem;border-top:1px solid var(--ink)}
+.sv>div{padding:0}.sv .f{aspect-ratio:4/3;margin-bottom:1.4rem}
 .sv h3{font-size:1.5rem;margin-bottom:.8rem}.sv p{color:var(--mute);font-size:.94rem}
 @media(max-width:900px){.sv{grid-template-columns:1fr 1fr;row-gap:40px}}@media(max-width:520px){.sv{grid-template-columns:1fr}}
 figure{margin:0}figure .f{overflow:hidden;background:var(--bg2)}
@@ -85,36 +85,22 @@ footer{padding:36px 0;font-size:.82rem;color:var(--mute)}footer .wrap{display:fl
 <p class="l">Roble es el estudio del Arq. Alessandro Rodríguez. Diseñamos, dibujamos los planos, renderizamos en 3D y construimos tu obra, tu cocina o tu remodelación con un solo responsable de principio a fin.</p>
 <div class="cta"><a class="btn s" href="#contacto">Pedir cotización gratis</a><a class="btn" href="#asesorias">Ver una remodelación real</a></div>
 <div class="facts"><div><b>CIV 316201</b>Arquitecto colegiado</div><div><b>Un solo equipo</b>Del plano a la obra</div><div><b>Render previo</b>Cero sorpresas</div></div></div>
-<div class="im"><img src="assets/img/hero.jpg" alt="Render 3D de sala y home office" fetchpriority="high"></div>
+<div class="im"><div class="tall"><img src="assets/img/hero.jpg" alt="Render 3D de sala y home office" fetchpriority="high"></div><div><img src="assets/img/of3.jpg" alt="Render de oficina en casa"></div><div><video src="assets/video/cocina-instalacion.mp4" muted loop playsinline autoplay preload="auto"></video></div></div>
 </div></section>
+<section class="strip"><div class="wrap g"><figure class="s4"><div class="f a169"><img src="assets/img/k1.jpg" alt="Cocina terminada en U"></div></figure><figure class="s4"><div class="f a169"><img src="assets/img/k3.jpg" alt="Cocina con nevera y vitrina"></div></figure><figure class="s4"><div class="f a169"><img src="assets/img/k4.jpg" alt="Cocina en instalación"></div></figure></div></section>
 
 <section id="servicios" class="alt"><div class="wrap g">
 <div class="sh g s12"><h2>Todo lo que tu espacio necesita, en un solo estudio</h2><p>Menos proveedores, menos errores y un presupuesto que se entiende desde el primer día.</p></div>
 <div class="sv">
-<div><h3>Renderizado 3D</h3><p>Imágenes fotorrealistas para decidir con certeza, presentar o vender tu proyecto.</p></div>
-<div><h3>Planimetría</h3><p>Plantas, cortes y detalles técnicos listos para permisos y para que el obrero los entienda.</p></div>
-<div><h3>Asesorías constructivas</h3><p>Te acompañamos en obra con materiales, tiempos y soluciones para remodelar sin gastar de más.</p></div>
-<div><h3>Cocinas a medida</h3><p>Fabricación e instalación completa: gabinetes, mesones y acabados al milímetro.</p></div>
+<div><div class="f"><img src="assets/img/rec.jpg" alt="Render de recibidor" loading="lazy"></div><h3>Renderizado 3D</h3><p>Imágenes fotorrealistas para decidir con certeza, presentar o vender tu proyecto.</p></div>
+<div><div class="f"><img src="assets/img/of3.jpg" alt="Render de oficina" loading="lazy"></div><h3>Planimetría</h3><p>Plantas, cortes y detalles técnicos listos para permisos y para que el obrero los entienda.</p></div>
+<div><div class="f"><img src="assets/img/r5.jpg" alt="Preparación de obra" loading="lazy"></div><h3>Asesorías constructivas</h3><p>Te acompañamos en obra con materiales, tiempos y soluciones para remodelar sin gastar de más.</p></div>
+<div><div class="f"><img src="assets/img/k0.jpg" alt="Cocina a medida" loading="lazy"></div><h3>Cocinas a medida</h3><p>Fabricación e instalación completa: gabinetes, mesones y acabados al milímetro.</p></div>
 </div></div></section>
 
 <section id="diseno"><div class="wrap">
 <div class="sh g"><h2>Diseño, modelado y render: decides viendo, no imaginando</h2><p>Cada pieza se modela en 3D antes de fabricarla. Ajustas colores, medidas y materiales en imagen, cuando cambiar no cuesta nada.</p></div>
-<div class="g gal">
-<figure class="s8"><div class="f a169"><img src="assets/img/d5.jpg" alt="Dormitorio principal" loading="lazy"></div><figcaption>Dormitorio principal</figcaption></figure>
-<figure class="s4"><div class="f" style="aspect-ratio:auto;height:calc(100% - 2.2rem)"><img src="assets/img/d4.jpg" alt="Cama tapizada y tocador" loading="lazy"></div><figcaption>Cama y tocador</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/d1.jpg" alt="Mueble flotante con paneles de listones" loading="lazy"></div><figcaption>Mueble flotante</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/d2.jpg" alt="Closet y espejo luminoso" loading="lazy"></div><figcaption>Closet y espejo con luz</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/d3.jpg" alt="Cabecero de tela y closet" loading="lazy"></div><figcaption>Cabecero y closet</figcaption></figure>
-</div>
-<h3 class="sub">Más proyectos</h3>
-<div class="g gal">
-<figure class="s4"><div class="f a43"><img src="assets/img/rec.jpg" alt="Recibidor" loading="lazy"></div><figcaption>Recibidor</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/hab.jpg" alt="Habitación principal" loading="lazy"></div><figcaption>Habitación principal</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/tv.jpg" alt="Área de TV" loading="lazy"></div><figcaption>Área de TV</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/nina.jpg" alt="Habitación infantil" loading="lazy"></div><figcaption>Habitación infantil</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/of3.jpg" alt="Oficina en casa" loading="lazy"></div><figcaption>Oficina en casa</figcaption></figure>
-<figure class="s4"><div class="f a43"><img src="assets/img/hero.jpg" alt="Sala y home office" loading="lazy"></div><figcaption>Sala y home office</figcaption></figure>
-</div>
+<div class="g gal"><figure class="s4"><div class="f a43"><img src="assets/img/d5.jpg" alt="Dormitorio principal" loading="lazy"></div><figcaption>Dormitorio principal</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/d4.jpg" alt="Cama y tocador" loading="lazy"></div><figcaption>Cama y tocador</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/d1.jpg" alt="Mueble flotante" loading="lazy"></div><figcaption>Mueble flotante</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/d2.jpg" alt="Closet y espejo con luz" loading="lazy"></div><figcaption>Closet y espejo con luz</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/d3.jpg" alt="Cabecero y closet" loading="lazy"></div><figcaption>Cabecero y closet</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/rec.jpg" alt="Recibidor" loading="lazy"></div><figcaption>Recibidor</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/hab.jpg" alt="Habitación principal" loading="lazy"></div><figcaption>Habitación principal</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/tv.jpg" alt="Área de TV" loading="lazy"></div><figcaption>Área de TV</figcaption></figure><figure class="s4"><div class="f a43"><img src="assets/img/nina.jpg" alt="Habitación infantil" loading="lazy"></div><figcaption>Habitación infantil</figcaption></figure></div>
 <h3 class="sub">Recorridos en video</h3>
 <div class="g gal">
 <figure class="s4"><div class="f a45"><video src="assets/video/recorrido-sala.mp4" muted loop playsinline preload="none" data-auto></video></div><figcaption>Sala</figcaption></figure>
@@ -157,16 +143,18 @@ footer{padding:36px 0;font-size:.82rem;color:var(--mute)}footer .wrap{display:fl
 <div><b>4</b><h3>Obra y entrega</h3><p>Fabricamos, instalamos y supervisamos hasta entregarte lo aprobado.</p></div>
 </div></div></div></section>
 
-<section id="contacto" class="fin"><div class="wrap">
-<h2>Cuéntanos tu proyecto y te respondemos hoy</h2>
+<section id="contacto" class="alt"><div class="wrap g" style="align-items:center;row-gap:40px">
+<div class="s6 tx2"><h2 style="font-size:clamp(2.2rem,4vw,3.4rem)">Cuéntanos tu proyecto y te respondemos hoy</h2>
 <p>Escríbenos por WhatsApp con una foto o una idea. Te orientamos sin compromiso y te enviamos una propuesta a tu medida.</p>
-<div class="cta"><a class="btn s" href="#">Escribir por WhatsApp</a><a class="btn" href="https://www.tiktok.com/@alessandro.mr9" target="_blank" rel="noopener">Ver más en TikTok</a></div>
+<div class="cta" style="margin-top:2rem"><a class="btn s" href="#">Escribir por WhatsApp</a><a class="btn" href="https://www.tiktok.com/@alessandro.mr9" target="_blank" rel="noopener">Ver más en TikTok</a></div>
+<p style="font-size:.92rem">WhatsApp: +58 412 088 1179</p></div>
+<div class="s6"><div class="f a43"><img src="assets/img/r9.jpg" alt="Cocina remodelada terminada" loading="lazy"></div></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Roble · Estudio de Arquitectura · Arq. Alessandro Rodríguez · CIV 316201</span><span>© 2026 Roble</span></div></footer>
+<footer><div class="wrap"><span>Roble · Estudio de Arquitectura · Arq. Alessandro Rodríguez · CIV 316201</span><span>+58 412 088 1179 · © 2026 Roble</span></div></footer>
 <a class="wa" href="#">WhatsApp</a>
 <script>
-var WA="https://wa.me/"; /* PON AQUÍ TU NÚMERO: https://wa.me/+584120881179 */
+var WA="https://wa.me/584120881179";
 var MSG="?text="+encodeURIComponent("Hola Roble, vi su página y quiero cotizar un proyecto.");
 document.querySelectorAll('#contacto a.s,a.wa').forEach(function(a){a.href=WA+MSG;a.target="_blank";a.rel="noopener"});
 var ba=document.getElementById('ba');ba.querySelector('input').addEventListener('input',function(e){var v=e.target.value;ba.querySelector('.af').style.clipPath='inset(0 0 0 '+v+'%)';ba.querySelector('.ln').style.left=v+'%'});
